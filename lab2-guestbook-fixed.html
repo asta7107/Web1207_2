@@ -1,0 +1,20 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>실습 2 · 방명록 (수정)</title><style>body{font-family:"Malgun Gothic",sans-serif;max-width:640px;margin:2rem auto;padding:0 1rem;line-height:1.6}input{padding:.4rem;width:60%}button{padding:.4rem .8rem}.item{background:#f1f4f9;margin:.4rem 0;padding:.5rem;border-radius:6px}a{color:#3a6ea5}</style></head><body>
+<h1>실습 2 · 방명록 (수정한 버전)</h1>
+<p>아래 입력값을 넣어 보세요.<br>
+① <code>&lt;b&gt;굵게&lt;/b&gt;</code><br>
+② <code>&lt;img src=x onerror="alert('내 사이트가 조작됨')"&gt;</code></p>
+<input id="msg" placeholder="방명록 입력">
+<button onclick="add()">등록</button>
+<div id="list"></div>
+<script>
+function add() {
+  const text =
+    document.getElementById("msg").value;
+  const div = document.createElement("div");
+  div.className = "item";
+  div.textContent = text;   // 수정 완료: 입력값이 글자 그대로 출력됨
+  document.getElementById("list")
+    .appendChild(div);
+}
+</script>
+</body></html>

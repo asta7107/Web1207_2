@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>실습 1 · localStorage</title><style>body{font-family:"Malgun Gothic",sans-serif;max-width:640px;margin:2rem auto;padding:0 1rem;line-height:1.6}input{padding:.4rem;width:60%}button{padding:.4rem .8rem}.item{background:#f1f4f9;margin:.4rem 0;padding:.5rem;border-radius:6px}a{color:#3a6ea5}</style></head><body>
+<h1>실습 1 · 메모 앱</h1>
+<p>F12 → Application → Local Storage 에서 값을 확인하고 직접 바꿔 보세요.</p>
+<input id="memo" placeholder="메모 입력">
+<button onclick="save()">저장</button>
+<p id="out"></p>
+<script>
+function save() {
+  localStorage.setItem("memo",
+    document.getElementById("memo").value);
+  show();
+}
+function show() {
+  document.getElementById("out").textContent =
+    localStorage.getItem("memo") || "";
+}
+show();
+</script>
+</body></html>
